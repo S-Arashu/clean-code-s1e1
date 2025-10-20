@@ -18,8 +18,9 @@
 }
 
 @media (max-width:768px) {
-  .main-img { text-align: center;
-}
+  .main-img { 
+    text-align: center;
+  }
 }
 .task-field {
   display: block;
@@ -41,7 +42,7 @@
 .task-lists, .task-section-title {
   list-style:none;
 }
-.task-input,.task-button{
+.task-input,.task-button {
   outline:none;
 }
 .task-button {
