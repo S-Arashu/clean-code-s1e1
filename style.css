@@ -36,14 +36,14 @@
   display: flex;
 }
 .task-section {
-  margin:0;
+  margin: 0;
   padding: 0px;
 }
 .task-lists, .task-section-title {
-  list-style:none;
+  list-style: none;
 }
 .task-input,.task-button {
-  outline:none;
+  outline: none;
 }
 .task-button {
   background: none;
@@ -136,14 +136,14 @@
 
 /* Edit Task */
 .task-lists > .task {
-  display:none
+  display: none
 }
 
 .edit-input .task {
-  display:inline-block;
-  width:224px
+  display: inline-block;
+  width: 224px
 }
 
 .edit-input .task-label {
-  display:none;
+  display: none;
 }
