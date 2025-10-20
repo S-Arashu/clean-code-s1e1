@@ -18,11 +18,11 @@ var createNewTaskElement = function (taskString) {
   listItem.classList.add("task-lists");
   //input (checkbox)
   var checkBox = document.createElement("input"); //checkbx
-  checkBox.classList.add("task-input");
+  checkBox.classList.add("task-lists__task-input");
   checkBox.classList.add("checkbox-input");
   //label
   var label = document.createElement("label"); //label
-  label.classList.add("task-label");
+  label.classList.add("task-lists__task-label");
   //input (text)
   var editInput = document.createElement("input"); //text
   //button.edit
@@ -34,7 +34,7 @@ var createNewTaskElement = function (taskString) {
   deleteButtonImg.classList.add("delete-img");
 
   label.innerText = taskString;
-  label.className = "task-label";
+  label.className = "task-lists__task-label";
 
   //Each elements, needs appending
   checkBox.type = "checkbox";
@@ -42,10 +42,10 @@ var createNewTaskElement = function (taskString) {
   editInput.className = "task";
 
   editButton.innerText = "Edit"; //innerText encodes special characters, HTML does not.
-  editButton.className = "edit";
+  editButton.className = "task-lists__edit";
   editButton.classList.add("task-button");
 
-  deleteButton.className = "delete";
+  deleteButton.className = "task-lists__delete";
   deleteButton.classList.add("task-button");
   deleteButtonImg.src = "./remove.svg";
   deleteButton.appendChild(deleteButtonImg);
@@ -82,7 +82,7 @@ var editTask = function () {
 
   var editInput = listItem.querySelector(".task");
   var label = listItem.querySelector("label");
-  var editBtn = listItem.querySelector(".edit");
+  var editBtn = listItem.querySelector(".task-lists__edit");
   var containsClass = listItem.classList.contains("edit-input");
   //If class of the parent is .editmode
   if (containsClass) {
@@ -143,9 +143,9 @@ addButton.addEventListener("click", ajaxRequest);
 var bindTaskEvents = function (taskListItem, checkBoxEventHandler) {
   console.log("bind list item events");
   //select ListItems children
-  var checkBox = taskListItem.querySelector("input[type=checkbox]");
-  var editButton = taskListItem.querySelector("button.edit");
-  var deleteButton = taskListItem.querySelector("button.delete");
+  var checkBox = taskListItem.querySelector(".checkbox-input");
+  var editButton = taskListItem.querySelector(".task-lists__edit");
+  var deleteButton = taskListItem.querySelector(".task-lists__delete");
 
   //Bind editTask to edit button.
   editButton.onclick = editTask;

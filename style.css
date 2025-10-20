@@ -4,16 +4,16 @@
   color: #333;
   font-family: Lato, sans-serif;
 }
-.main-img {
+.matrix-tasks__img-block {
   width: 500px;
   margin: 0 auto;
   display: block;
   text-align: right;
 }
-.matrix-img {
+.matrix-tasks__img {
   width: 100%;
 }
-.more-info {
+.matrix-tasks__more-info {
   font-family: fantasy, cursive;
 }
 
@@ -28,12 +28,12 @@
   margin: 0 auto 0;
 }
 .task,
-.task-label {
+.task-lists__task-label {
   width: 56%;
   display: inline-block;
   flex-grow: 1;
 }
-.task-add {
+.add-item__task-add {
   display: flex;
 }
 .task-section {
@@ -62,7 +62,7 @@
 }
 /* Heading */
 .task-section-title,
-.new-task-label {
+.add-item__new-task-label {
   color: #333;
   font-weight: 700;
   font-size: 15px;
@@ -88,7 +88,7 @@
 }
 
 /* New Task */
-.new-task-label {
+.add-item__new-task-label {
   display: block;
   margin: 0 0 20px;
 }
@@ -113,7 +113,7 @@
 .checkbox-input {
   margin: 0 10px;
 }
-.task-label {
+.task-lists__task-label {
   padding-left: 10px;
   box-sizing: border-box;
   font-size: 18px;
@@ -132,7 +132,7 @@
 }
 
 /* Completed */
-#completed .task-label {
+#completed .task-lists__task-label {
   text-decoration: line-through;
   color: #888;
 }
@@ -147,6 +147,6 @@
   width: 224px;
 }
 
-.edit-input .task-label {
+.edit-input .task-lists__task-label {
   display: none;
 }
