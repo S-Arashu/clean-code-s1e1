@@ -15,11 +15,14 @@ var completedTasksHolder = document.getElementById("completed"); //completed-tas
 //New task list item
 var createNewTaskElement = function (taskString) {
   var listItem = document.createElement("li");
-
+  listItem.classList.add("task-lists");
   //input (checkbox)
   var checkBox = document.createElement("input"); //checkbx
+  checkBox.classList.add("task-input");
+  checkBox.classList.add("checkbox-input");
   //label
   var label = document.createElement("label"); //label
+  label.classList.add("task-label");
   //input (text)
   var editInput = document.createElement("input"); //text
   //button.edit
@@ -28,9 +31,10 @@ var createNewTaskElement = function (taskString) {
   //button.delete
   var deleteButton = document.createElement("button"); //delete button
   var deleteButtonImg = document.createElement("img"); //delete button image
+  deleteButtonImg.classList.add("delete-img");
 
   label.innerText = taskString;
-  label.className = "task";
+  label.className = "task-label";
 
   //Each elements, needs appending
   checkBox.type = "checkbox";
@@ -39,8 +43,10 @@ var createNewTaskElement = function (taskString) {
 
   editButton.innerText = "Edit"; //innerText encodes special characters, HTML does not.
   editButton.className = "edit";
+  editButton.classList.add("task-button");
 
   deleteButton.className = "delete";
+  deleteButton.classList.add("task-button");
   deleteButtonImg.src = "./remove.svg";
   deleteButton.appendChild(deleteButtonImg);
 
@@ -74,10 +80,10 @@ var editTask = function () {
 
   var listItem = this.parentNode;
 
-  var editInput = listItem.querySelector("input[type=text]");
+  var editInput = listItem.querySelector(".task");
   var label = listItem.querySelector("label");
   var editBtn = listItem.querySelector(".edit");
-  var containsClass = listItem.classList.contains("editMode");
+  var containsClass = listItem.classList.contains("edit-input");
   //If class of the parent is .editmode
   if (containsClass) {
     //switch to .editmode
@@ -90,7 +96,7 @@ var editTask = function () {
   }
 
   //toggle .editmode on the parent.
-  listItem.classList.toggle("editMode");
+  listItem.classList.toggle("edit-input");
 };
 
 //Delete task.
